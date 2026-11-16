@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.7",
-  "notes": "Исправлено: сохранённые серверы больше не пропадают после нескольких дней без запуска.",
-  "apk": "https://github.com/filipplolua/flou-releases/releases/download/v1.2.7/FLOU-1.2.7.apk",
-  "apkTv": "https://github.com/filipplolua/flou-releases/releases/download/v1.2.7/FLOU-1.2.7-tv-lite.apk",
-  "apkSha256": "a65f5b43339f9456769e8c796096cfb0d2b5fef7d059766b19e3e0193d6f351f",
-  "apkTvSha256": "5f4024e412b4b7494339c65e5449b5d5b65fc342bc20ba6c37820f318737c241"
+  "versionCode": 13,
+  "versionName": "1.2.10",
+  "notes": "Туннель надёжнее: «тихо умершее» соединение распознаётся и переключается, исправлен DNS в TUN-режиме, geo-правила кэшируются. Импорт отсеивает заведомо нерабочие Reality-серверы. Новое: логи ядра в просмотрщике на Android; недоступные серверы скрываются из списка (отключается в настройках подписок); ссылки маршрутизации HAPP применяются с подтверждением.",
+  "apk": "https://github.com/filipplolua/flou-releases/releases/download/v1.2.10/FLOU-1.2.10.apk",
+  "apkTv": "https://github.com/filipplolua/flou-releases/releases/download/v1.2.10/FLOU-1.2.10-tv-lite.apk",
+  "apkSha256": "7f4c525e4e115b88abb162b7053e16ed1f132365c3120565aa8e8b81ce1fe063",
+  "apkTvSha256": "15fb027f5451c9336462c68a4d8cb3755b109aa1173ebbcac02b991b8004e3b6"
 }
